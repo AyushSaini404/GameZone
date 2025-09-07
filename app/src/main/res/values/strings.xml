@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Game Zone</string>
+    <string name="splash_image">splash_image</string>
+    <string name="welcome_text">Welcome to GameZone!</string>
+    <string name="games">GAMES</string>
+    <string name="tic_tac_toe">TIC-TAC-TOE</string>
+    <string name="rock_paper_scissors">ROCK PAPER SCISSORS</string>
+    <string name="coming_soon">COMING SOON</string>
+    <string name="dots_and_boxes">DOTS AND BOXES</string>
+    <string name="sliding_puzzle">SLIDING PUZZLE</string>
+    <string name="home">Home</string>
+    <string name="settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="tic_tac_toe_cell">Tic Tac Toe cell</string>
+    <string name="scissors">Scissors</string>
+    <string name="paper">Paper</string>
+    <string name="rock">Rock</string>
+    <string name="you">You:</string>
+    <string name="ai">AI:</string>
+    <string name="result">Result</string>
+    <string name="sliding_numbers">sliding_numbers</string>
+    <string name="shuffle">Shuffle</string>
+    <string name="initial_move">Moves: 0</string>
+</resources>
